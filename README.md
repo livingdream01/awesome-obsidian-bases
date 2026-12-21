@@ -140,6 +140,7 @@ Useful in the same space, but not Bases-specific.
 - [ai-memory-vault (jaredrhod)](https://github.com/jaredrhod/ai-memory-vault) - An open-source system and templates for persistent AI memory.
 - [obsidian-second-brain (eugeniughelbur)](https://github.com/eugeniughelbur/obsidian-second-brain) - A cross-platform skill using your vault as memory for many CLI agents.
 - [basic-memory](https://github.com/basicmachines-co/basic-memory) - Markdown-native memory you can point at an Obsidian vault.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Related: importers
 
