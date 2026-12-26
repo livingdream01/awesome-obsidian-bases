@@ -138,6 +138,7 @@ Useful in the same space, but not Bases-specific.
 
 - [obsidian-mind (breferrari)](https://github.com/breferrari/obsidian-mind) - A self-organising vault giving coding agents persistent memory.
 - [ai-memory-vault (jaredrhod)](https://github.com/jaredrhod/ai-memory-vault) - An open-source system and templates for persistent AI memory.
+- [ai-memory-starter (mproro811-byte)](https://github.com/mproro811-byte/ai-memory-starter) - A plain-Markdown starter vault that works as shared memory for AI agents (AGENTS.md, memory files, wikilinks), with a zero-dependency linter for broken links and duplicates.
 - [obsidian-second-brain (eugeniughelbur)](https://github.com/eugeniughelbur/obsidian-second-brain) - A cross-platform skill using your vault as memory for many CLI agents.
 - [basic-memory](https://github.com/basicmachines-co/basic-memory) - Markdown-native memory you can point at an Obsidian vault.
 
